@@ -1,0 +1,21 @@
+{
+  "projectName": "Pocket Tasks",
+  "vision": "Build a minimal mobile-friendly task management MVP that helps busy people quickly capture, organize, and complete daily tasks.",
+  "scope": "A lightweight MVP with a mobile-first dashboard, task list, create task flow, task completion, and simple status filtering.",
+  "constraints": "Keep the UI mobile-friendly, the feature set intentionally small, the implementation straightforward, and the experience polished enough for a hackathon demo.",
+  "goals": "Create a real local coding workspace that a frontend, backend, QA, DevOps, and reviewer team can collaborate around.",
+  "framework": "React + Vite",
+  "packageManager": "pnpm",
+  "appType": "full-stack",
+  "projectPath": "pocket-tasks",
+  "initializeGit": true,
+  "workspacePath": ".pm-workspaces/pocket-tasks",
+  "roles": [
+    "frontend-engineer",
+    "backend-engineer",
+    "qa-engineer",
+    "devops-engineer",
+    "reviewer"
+  ],
+  "createdAt": "2026-03-18T06:29:04.778Z"
+}

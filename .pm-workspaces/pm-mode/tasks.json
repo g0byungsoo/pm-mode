@@ -1,0 +1,38 @@
+[
+  {
+    "id": "workspace-bootstrap",
+    "title": "Create project workspace",
+    "assignee": "DevOps Engineer",
+    "status": "done"
+  },
+  {
+    "id": "context-rail",
+    "title": "Implement Project Context rail",
+    "assignee": "Frontend Engineer",
+    "status": "working"
+  },
+  {
+    "id": "role-chat-api",
+    "title": "Define shared role-chat API",
+    "assignee": "Backend Engineer",
+    "status": "ready"
+  },
+  {
+    "id": "workspace-acceptance",
+    "title": "Validate workspace interactions",
+    "assignee": "QA Engineer",
+    "status": "ready"
+  },
+  {
+    "id": "release-readiness",
+    "title": "Prepare demo environment notes",
+    "assignee": "DevOps Engineer",
+    "status": "ready"
+  },
+  {
+    "id": "final-review",
+    "title": "Approve PM Mode demo scope",
+    "assignee": "Reviewer",
+    "status": "ready"
+  }
+]

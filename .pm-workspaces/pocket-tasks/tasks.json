@@ -1,0 +1,38 @@
+[
+  {
+    "id": "workspace-bootstrap",
+    "title": "Create project workspace",
+    "assignee": "DevOps Engineer",
+    "status": "done"
+  },
+  {
+    "id": "frontend-mvp",
+    "title": "Build mobile task list UI",
+    "assignee": "Frontend Engineer",
+    "status": "working"
+  },
+  {
+    "id": "backend-task-flow",
+    "title": "Define task API contract",
+    "assignee": "Backend Engineer",
+    "status": "ready"
+  },
+  {
+    "id": "qa-acceptance",
+    "title": "Check task flow acceptance",
+    "assignee": "QA Engineer",
+    "status": "ready"
+  },
+  {
+    "id": "release-hardening",
+    "title": "Prepare release notes",
+    "assignee": "DevOps Engineer",
+    "status": "ready"
+  },
+  {
+    "id": "final-review",
+    "title": "Approve MVP scope",
+    "assignee": "Reviewer",
+    "status": "ready"
+  }
+]
